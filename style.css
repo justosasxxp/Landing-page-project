@@ -1,9 +1,11 @@
 body{
     font-family: Roboto, sans-serif;
+    margin: 0px;
     display: flex;
     flex-direction: column;
     height: 100vh;
     width: auto;
+    
 }
 .header{
     display: flex;
@@ -43,7 +45,7 @@ ul{
     align-content: center;
     width: 350px;
     margin-bottom: 35px;
-
+    height: auto;
  }
 .imagine{
     height: 250px;
@@ -60,10 +62,161 @@ ul{
 }
 
 .button-1{
+    border: none;
+    border-radius: 5px;
+    
     height: 42px;
     width: 120px;
     background: #3882F6;
     color: #F9F8E7;
     font-weight: bold;
     font-size: 18px;
+}
+/*third box*/
+.barrier
+{
+display: flex;
+justify-content: center;
+height: auto;
+width: auto;
+margin: 10px 70px 10px 70px;
+}
+.barrier p{
+    justify-content: center;
+    align-items: center;
+    font-size: 36px;
+    font-weight: bold;
+}
+.list-3{
+    display: flex;
+    flex-direction: row;
+    width:auto;
+    height: auto;
+}
+.list-3 img{
+    height: 100px;
+    width: 100px;
+    border: solid 2px blue;
+    border-radius: 15px;
+}
+.list-3 ul{
+    display: flex;
+    flex-direction: row;
+    justify-items: center;
+}
+
+.list-3 li{
+    height: 200px;
+    width: 200px;
+}
+.list-3{
+    display: flex;
+justify-content: center;
+height: auto;
+width: auto;
+margin: 10px 70px 70px 70px;
+}
+.list-3 p{
+    height: auto;
+    width: 120px;
+}
+/*magical quote*/
+.quote{
+    display: flex;
+    justify-content: center;
+    width: auto;
+    flex-direction: row;
+    background: #7e8186;
+   padding: 20px;
+}
+
+.quote .whole{
+    display: flex;
+    font-size: 36px;
+    font-weight: 300px;
+    width: 900px;
+    height: auto;
+}
+
+.quote .name{
+    display: flex;
+     justify-content: end;
+     margin-right: 72px;
+     font-weight: bold;
+     font-size: 20px;
+}
+.quote .deux{
+    flex-direction: column;
+    height: auto;
+    width: 900px;
+}
+
+/*fourth box */
+.patek{
+    padding: 100px;
+    display: flex;
+    height: auto;
+    width: auto;
+    justify-content: space-between;
+}
+.patek .go{
+    display: flex;
+    justify-content: space-between;
+    background: #3882F6;
+    color: white;
+    width: auto;
+    height: auto;
+    padding: 12px;
+}
+.patek button {
+    border: 2px solid white;
+    border-radius: 5px;
+    height: 42px;
+    width: 120px;
+    background: #3882F6;
+    color: #F9F8E7;
+    font-weight: bold;
+    font-size: 18px;
+
+}
+.go button{
+    margin-top: 20px;
+    margin-right: 35px;
+}
+
+.go{
+    width: auto;
+    height: auto;
+    gap: 500px;
+    border-radius: 7px;
+   
+}
+
+.patek .wrist{
+    display: flex;
+    flex-direction: column;
+    margin-left: 35px;
+}
+.wrist h2{
+    margin-bottom: -2px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+.footer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background:#1F2937;
+    color:#F9F8E7;
+    padding: 35px;
 }
